@@ -3,3 +3,5 @@ Hello, we are three students of the degree of industrial design engineering from
 This project has been carried out for the Academic Uses subject of the third year of our degree. Here we present everything that's necessary to carry out our project.
 
 
+Our project is based on the cap that appears in the Harry Potter movie. For those who do not know about this hat, it is used so that each student of the school knows which house they belong to (Gryffindor, Hufflepuf, Ravenclaw, Slytherin).
+
