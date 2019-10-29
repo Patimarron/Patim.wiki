@@ -5,4 +5,3 @@ This project has been carried out for the Academic Uses subject of the third yea
 
 Our project is based on the cap that appears in the Harry Potter movie. The Sorting Hat has the mission of determining to which of the four houses (Gryffindor, Hufflepuff, Ravenclaw or Slytherin) a new student must belong when entering Hogwarts.
 
-https://opinionstage-res.cloudinary.com/image/upload/c_lfill,dpr_2.0,f_auto,fl_lossy,q_auto:good,w_700/v1/polls/xaveeoplebiuppqv0baz
