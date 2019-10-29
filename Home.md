@@ -1,4 +1,3 @@
 Welcome to the our Sorting Hat wiki!
 
-
-![](https://opinionstage-res.cloudinary.com/image/upload/c_lfill,dpr_2.0,f_auto,fl_lossy,q_auto:good,w_700/v1/polls/xaveeoplebiuppqv0baz)
+![](https://fotografias.antena3.com/clipping/cmsimages01/2017/03/06/886FAAD6-44E3-4E06-AC03-C4F3FF479857/58.jpg)
