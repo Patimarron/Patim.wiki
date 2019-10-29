@@ -1,1 +1,1 @@
-Welcome to the Patim wiki!
+Welcome to the our wiki!
