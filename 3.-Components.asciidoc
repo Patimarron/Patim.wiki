@@ -1,1 +1,10 @@
-asdf
+
+Arduino (Uno R3 Controller Board 1PC)
+2 Servo Motor (SG90) 1PC
+Ultrasonic Sensor 1PC
+USB Cable 1PC
+Breadboard 1PC
+Female-to-male Dulpont Write 10PCS
+65 Jumper Wire 1PC
+1 LED RGB 1PC
+3 Resistors 120PCS 220 Ohm.
